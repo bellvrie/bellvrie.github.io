@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Mel Winstanley</title>
+  <style>
+    :root{
+      --bg1: #b81c36ff;
+      --bg2: #b81c36ff;
+      --accent: #ff4d88;
+      --accent-2: #c41c46ff;
+      --muted: #520000ff;
+      --card: #c93939ff;
+      --glass: rgba(214, 214, 214, 1);
+      --shadow: 0 8px 24px rgba(0,0,0,0.08);
+      --radius: 14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      background color: 
+      margin:0;
+      min-height:100vh;
+      background: radial-gradient(1200px 600px at 10% 10%, var(--bg1), transparent 10%), radial-gradient(900px 400px at 90% 90%, var(--bg2), transparent 10%), linear-gradient(180deg,#fff 0%, #fff7fb 100%);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:48px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:16px;
+    }
+    .wrap{
+      width:100%;
+      max-width:980px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));
+      border-radius:20px;
+      padding:28px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,77,136,0.06);
+    }
+
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{
+      width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:28px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 6px 18px rgba(255,77,136,0.18)
+    }
+    h1{font-size:28px;margin:0}
+    .tag{color:var(--muted);font-size:13px}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:18px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+      border:1px solid rgba(9,9,9,0.03);
+    }
+
+    .hero{
+      padding:22px;
+      background: linear-gradient(135deg, rgba(255,77,136,0.06), rgba(255,179,198,0.04));
+      display:flex;flex-direction:column;gap:12px;border-radius:12px;margin-bottom:14px
+    }
+    .hero p{margin:0;color:var(--muted)}
+
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+    .section-title h2{font-size:18px;margin:0}
+    .signs{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:14px;color:#222}
+
+    .tips li{margin:8px 0;color:var(--muted)}
+
+    .confess {
+      display:flex;flex-direction:column;gap:10px
+    }
+    textarea{width:100%;min-height:120px;padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);resize:vertical;font-size:15px}
+    input, button{padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);font-size:15px}
+    .row{display:flex;gap:8px}
+    .btn{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;border:none;cursor:pointer;box-shadow:0 8px 20px rgba(255,77,136,0.14)
+    }
+    .btn-ghost{background:transparent;border:1px dashed rgba(0,0,0,0.06)}
+
+    .side{display:flex;flex-direction:column;gap:12px}
+    .card.small{padding:14px}
+    .generator{display:flex;gap:10px;align-items:flex-start}
+    .compliment{font-weight:600}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .logo{width:56px;height:56px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">:o</div>
+      <div>
+        <h1>
+          hello — Mr. Half british man Winstanley</h1>
+        <div class="tag">I admire you but I do not want to go beyond, wag kang ano</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <div class="card hero">
+          <h2> Thougths </h2>
+          <p> I do not know why you nag deact but anyway, it's kinda peaceful to rn away from socmed</p>
+        </div>
+
+        <section class="card">
+          <div class="section-title"><h2>Bakit I still admiring you?</h2><span class="tag"></span></div>
+          <div class="signs">
+            <div class="chip">Wise man</div>
+            <div class="chip">You are intelligent</div>
+            <div class="chip">Man of god</div>
+            <div class="chip">Gentleman</div>
+            <div class="chip">Cutie mag relapse sa notes xD</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><h2>Friendly tips</h2><span class="tag"></span></div>
+          <ul class="tips">
+            <li>Even we are just talking in the notes but you are really <br>
+            the type of man I want, I did try to find a man just around <br>
+            my age nah, idk what you do but freak, kahit nag deact kana you 
+           <br> you still got me T^T</li>
+            
+          </ul>
+        </section>
+
+       
+      </main>
+
+      <aside class="side">
+        <div class="card small">
+          <div class="section-title"><h2>Reasoning</h2><span class="tag"></span></div>
+          <div class="generator">
+            <div style="flex:1">
+              <div class="compliment" id="compliment">You're the kind of person who brightens a room.</div>
+              <div style="margin-top:10px"><button class="btn" id="genBtn">Click to next</button> <button class="btn btn-ghost" id="addBtn">xD</button></div>
+            </div>
+          </div>
+        </div>
+
+      
+   
+  </div>
+
+  <script>
+    const compliments = [
+      "Cool humor",
+      "You are not same with those other man nowadays",
+      "Bully atung gi ubo ko😒",
+      "Gi kataw an ko na napiyok ko😒",
+      "You are totally rare, Mr. Mel Bryan Winstanley"
+      "Miss na kita T^T",
+    ];
+
+    const genBtn = document.getElementById('genBtn');
+    const complimentEl = document.getElementById('compliment');
+    const addBtn = document.getElementById('addBtn');
+    const copyBtn = document.getElementById('copyBtn');
+    const mailtoBtn = document.getElementById('mailtoBtn');
+
+    genBtn.addEventListener('click', ()=>{
+      const c = compliments[Math.floor(Math.random()*compliments.length)];
+      complimentEl.textContent = c;
+    });
+
+    addBtn.addEventListener('click', ()=>{
+      const txt = document.getElementById('userMsg');
+      txt.value = txt.value + "\n\n" + complimentEl.textContent;
+      txt.focus();
+    });
+
+    copyBtn.addEventListener('click', async ()=>{
+      const txt = document.getElementById('userMsg');
+      try{
+        await navigator.clipboard.writeText(txt.value);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(()=> copyBtn.textContent = 'Copy',1200);
+      }catch(e){
+        alert('Copy failed — select the text and press Ctrl+C');
+      }
+    });
+
+    mailtoBtn.addEventListener('click', ()=>{
+      const to = document.getElementById('toEmail').value.trim();
+      const body = encodeURIComponent(document.getElementById('userMsg').value);
+      const subject = encodeURIComponent('A note from me');
+      const href = (to? `mailto:${to}?subject=${subject}&body=${body}` : `mailto:?subject=${subject}&body=${body}`);
+      window.location.href = href;
+    });
+  </script>
+</body>
+</html>
